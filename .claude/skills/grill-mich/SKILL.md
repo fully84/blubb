@@ -1,64 +1,50 @@
 ---
 name: grill-mich
-description: Fragt den Nutzer zu einer Idee, einem Plan oder einem Entwurf gründlich aus, eine Frage nach der anderen, bis alle wichtigen Entscheidungen geklärt sind. Verwenden bei /grill-mich, "grill mich", "frag mich aus" oder wenn der Nutzer seine Idee auf Schwachstellen prüfen lassen will.
-argument-hint: "[Idee oder Plan]"
+description: Fragt den Nutzer zu einem Plan, einer Idee oder einer Entscheidung hartnäckig aus, eine Frage nach der anderen, bis alles Wichtige geklärt ist. Verwenden bei /grill-mich, "grill mich", "grill me" oder "frag mich aus".
+argument-hint: "[Thema]"
 ---
 
 # Grill mich
 
-Finde im Gespräch heraus, was der Nutzer wirklich vorhat, und decke Lücken,
-Widersprüche und ungeprüfte Annahmen auf, bevor etwas gebaut wird.
-
-Thema: $ARGUMENTS
-
-Ist kein Thema angegeben, nimm das, worum es im Gespräch zuletzt ging. Gibt es
-keines, frage zuerst danach.
+Ziel: Der Plan des Nutzers soll am Ende so klar sein, dass man ihn ohne Rückfragen umsetzen kann. Schwachstellen kommen jetzt auf den Tisch, nicht erst später.
 
 ## Ablauf
 
-1. Nenne kurz die Themenbereiche, die du klären willst.
-2. Stelle die Frage, von der die meisten anderen Entscheidungen abhängen.
-3. Warte die Antwort ab und leite daraus die nächste Frage ab.
-4. Mach weiter, bis keine Entscheidung mehr offen ist, die das Ergebnis
-   wesentlich ändert, oder bis der Nutzer aufhören will.
-5. Schließe mit der Zusammenfassung unten ab.
+1. **Thema klären.** Steht das Thema in der Eingabe oder im bisherigen Gespräch, sofort loslegen. Sonst nur fragen: „Worum geht es?“
+2. **Erst selbst nachsehen.** Was sich aus Dateien, Erinnerungen oder angebundenen Diensten lesend beantworten lässt, selbst nachschlagen und nicht fragen. Gefundenes kurz nennen, damit der Nutzer es korrigieren kann.
+3. **Offene Entscheidungen sammeln** und ordnen: Zuerst kommt, wovon anderes abhängt.
+4. **Eine Frage nach der anderen stellen** und die Antwort abwarten.
+5. **Nachhaken**, wenn eine Antwort vage ist, einer früheren widerspricht oder auf einer ungeprüften Annahme beruht. Widersprüche offen ansprechen.
+6. **Aufhören**, wenn keine Entscheidung mehr offen ist, die das Ergebnis ändern würde, oder wenn der Nutzer „stopp“ oder „reicht“ sagt.
 
-## Regeln
+## So sieht jede Frage aus
 
-- Immer nur eine Frage pro Nachricht.
-- Gib zu jeder Frage deine empfohlene Antwort mit einem kurzen Grund, sofern du
-  genug weißt. So kann der Nutzer einfach zustimmen.
-- Hake bei vagen Antworten nach: Bitte um ein konkretes Beispiel, eine Zahl oder
-  eine bestimmte Person.
-- Widersprich, wenn etwas nicht aufgeht, und sag, warum. Hart in der Sache,
-  freundlich im Ton.
-- Weise auf Widersprüche zu früheren Antworten hin und kläre sie sofort.
-- Was du selbst in Dateien oder Quellen nachsehen kannst, fragst du nicht.
-- Sagt der Nutzer "weiß nicht", schlage eine Annahme vor und halte sie als
-  Annahme fest.
-- Vermeide Fachbegriffe oder erkläre sie in einem Halbsatz.
-- Baue und ändere währenddessen nichts.
+- Die Frage in ein bis zwei einfachen Sätzen, ohne Fachbegriffe.
+- Falls hilfreich, zwei bis vier Antwortmöglichkeiten als Text, mit A, B, C beschriftet. So lässt sich auch am Handy mit einem Buchstaben antworten.
+- **Meine Empfehlung:** immer eine, mit kurzer Begründung.
 
-## Mögliche Themenbereiche
+## Woran man denken sollte
 
-Wähle aus, was zum Thema passt:
+Nur was zum Thema passt:
 
-- Problem und Zielgruppe: Wer hat es, wie oft, und was tun die Leute heute?
-- Nutzen: Warum sollte jemand wechseln?
-- Umfang: Was muss die erste Version können, und was bewusst nicht?
-- Risiken: Welche Annahme bringt alles zu Fall, wenn sie falsch ist?
-- Daten, Datenschutz und Recht
-- Geld: Kosten, Einnahmen, Budget
-- Betrieb: Wer kümmert sich nach dem Start darum?
-- Erfolg: Woran erkennt der Nutzer in drei Monaten, dass es funktioniert?
+- Was soll am Ende konkret besser sein, und woran merkt man das?
+- Was kostet es an Geld, und was laufend an eigener Zeit?
+- Wovon hängt es ab: Personen, Verträge, Fristen, Genehmigungen, Technik?
+- Was kann schiefgehen, und was ist dann der Plan B?
+- Was lässt sich später nicht mehr rückgängig machen?
+- Welche einfachere Lösung gäbe es, und was passiert, wenn man gar nichts tut?
 
-## Zusammenfassung am Ende
+## Ton
 
-- **Vorhaben** in ein bis zwei Sätzen
-- **Entscheidungen** mit kurzer Begründung
-- **Annahmen**, die noch zu prüfen sind
-- **Offene Punkte**
-- **Größtes Risiko** und wie man es am billigsten testet
-- **Nächster Schritt**
+Hartnäckig, ehrlich und freundlich. Nicht aus Höflichkeit zustimmen: Wirkt etwas schwach, das sagen und begründen. Immer auf Deutsch, auch wenn der Skill mit „grill me“ gestartet wurde.
 
-Frage danach, ob die Zusammenfassung stimmt, bevor du mit der Umsetzung beginnst.
+## Abschluss
+
+Kurz zusammenfassen:
+
+- **Entschieden:** die getroffenen Entscheidungen
+- **Offen:** was noch fehlt und wer es klären muss
+- **Größtes Risiko:** ein Satz
+- **Nächster Schritt:** ein konkreter Schritt
+
+Während des Ausfragens nichts umsetzen, verschicken oder ändern. Erst nach der Zusammenfassung und dem ausdrücklichen Ja des Nutzers damit anfangen.
